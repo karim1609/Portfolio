@@ -1,0 +1,7 @@
+node_modules
+dist
+.tmp
+*.local
+.DS_Store
+scripts/*.png
+scripts/smoke-*.png
