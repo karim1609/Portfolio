@@ -5,3 +5,5 @@ dist
 .DS_Store
 scripts/*.png
 scripts/smoke-*.png
+
+.vercel
